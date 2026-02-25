@@ -1,0 +1,43 @@
+:root {
+    --colorMain: black;
+    --colorComplementary: floralwhite;
+    --colorContent: darkslategray;
+    --colorWarning: firebrick;
+
+    --fontNarrow: 'Arial Narrow', 'Segoe UI Condensed', 'Bahnschrift Condensed', 'Helvetica Neue Condensed', 'Liberation Sans Narrow', 'DejaVu Sans Condensed', sans-serif;
+}
+
+form {
+    fieldset {
+        border-color: var(--colorMain);
+    }
+    input {
+        width: calc(100% - 1rem);
+    }
+}
+
+#btnDisconnect {
+    padding: 0.5rem 1rem;
+    font-size: 0.9rem;
+    color: var(--colorComplementary);
+    background-color: var(--colorWarning);
+}
+
+#output {
+    max-height: 40vw;
+    padding: 0 1rem;
+    border: solid thin var(--colorMain);
+    border-radius: 0.3rem;
+    overflow: auto;
+
+    .timestamp {
+        font-size: 0.8rem;
+        font-weight: bold;
+        font-family: var(--fontNarrow);
+    }
+    .content {
+        text-indent: 2rem;
+        font-weight: bold;
+        color: var(--colorContent);
+    }
+}

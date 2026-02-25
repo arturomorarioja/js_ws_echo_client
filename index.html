@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebSocket Test</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/water.css@2/out/water.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/ws.js" type="module"></script>
+</head>
+<body>
+    <header>
+        <h1>WebSocket Client</h1>
+    </header>
+    <main>
+        <form id="frmWS">
+            <fieldset>
+                <div>
+                    <label for="txtMessage">Message</label>
+                    <input type="text" id="txtMessage" required>
+                </div>
+                <div>
+                    <button type="submit">Send</button>
+                </div>
+            </fieldset>
+        </form>
+        <section>
+            <button id="btnDisconnect">Disconnect</button>
+        </section>
+        <section id="output">
+        </section>
+    </main>
+    <footer>
+        <p>Test server at <a href="https://websocket.org/tools/websocket-echo-server" 
+            title="WebSocket.org" target="_blank">WebSocket.org</a></p>
+    </footer>
+</body>
+</html>
